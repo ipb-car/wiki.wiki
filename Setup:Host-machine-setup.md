@@ -24,7 +24,7 @@ In just a few simple steps, you can get a freshly installed Linux machine to bui
 3. log in to our docker private registry
 
 ```shell
-docker login -u ipb_car -p zzxMDFwg6LyM3hW6TB4c gitlab.ipb.uni-bonn.de:4567
+docker login -u ipb_car -p <TOKEN> gitlab.ipb.uni-bonn.de:4567
 ```
 
 That's it! You are ready to [launch the system.](https://gitlab.ipb.uni-bonn.de/ipb-team/robots/ipb-car/docs/-/wikis/How-to%3ALaunch-the-system)
