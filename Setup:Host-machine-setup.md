@@ -69,7 +69,7 @@ Just follow the official [instructions](https://docs.docker.com/engine/install/l
 To access our private docker images, you **must** log in to our private registry, fire up a shell, and run:
 
 ```shell
-docker login -u ipb_car -p zzxMDFwg6LyM3hW6TB4c gitlab.ipb.uni-bonn.de:4567
+docker login -u ipb_car -p <TOKEN> gitlab.ipb.uni-bonn.de:4567
 ```
 
 ####
